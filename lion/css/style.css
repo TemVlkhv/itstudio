@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css?family=Amatic+SC|Underdog|Marck+Script');
+
+
+section {
+	display: flex;
+}
+
+p {
+	margin: 20px;
+	padding: 20px;
+}
+
+q {
+	margin: 20px;
+	padding: 20px;
+	quotes:'«' '»';
+	font-family: 'Marck Script', cursive;
+	font-size: 30px;
+	color: #fb017d;
+
+}
+
+.lion_king{
+	align-items: center;
+ 	justify-content: center;
+	font-size: 100px;
+	color: #a00358;
+}
+
+.lion_king h1{
+	font-size: 100px;
+	color: #a00358;
+	text-shadow: 3px 2px 0px #f7d8e1,
+	5px 5px 10px #f6a9bf,
+	-10px 5px 15px #fafb8e,
+	-5px -5px 25px #bb03f7;
+	
+	
+	
+
+}
+
+.lion_child p{
+	font-family: 'Underdog', cursive;
+	font-weight: bold;
+	font-size:50pt;
+	color: #0411b6;
+	text-shadow: 2px 8px 6px rgba(0,0,0,0.2), 0px -3px 1px #5b483d;
+
+}
+
+
+
+.hakuna_text{
+	align-self: flex-end;
+}
+
+.hakuna_text p{
+	border-left: 2px solid #fcd88c;
+	border-top: 6px solid #fcd88c;
+	word-spacing: 10px;
+	font-family: 'Amatic SC', cursive;
+	font-size: 18pt;
+	color: #f3cf7b;
+	font-weight: bold;
+	text-shadow: 1px 1px 0px #5b483d;
+
+}
+
+.hakuna_poem p{
+	border-right: 10px solid #fcd88c;
+ 	border-bottom: 2px solid #fcd88c;
+	text-align: center;
+	line-height: 2;
+	font-family: 'Amatic SC', cursive;
+	color: #9a5217;
+	font-size: 20pt;
+	font-weight: bold;
+	text-shadow: 1px 1px 0px #5b483d;
+
+}
+
+.hakuna{
+	margin-top: -100px;
+}
+
+.greeting{
+	text-indent: 12px;
+}
