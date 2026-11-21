@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css?family=Marck+Script");
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-image: url(../images/bg.jpg);
+  font-family: "Marck Script", cursive;
+  color: gold;
+  text-shadow: 6px 6px 3px black;
+}
+h1 {
+  font-size: 100px;
+  text-align: center;
+  margin-bottom: 50px;
+  transition: color 0.5s linear;
+}
+h1:hover {
+  color: goldenrod;
+}
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  background-color: rgba(245, 161, 39, 0.5);
+  padding: 50px;
+}
+.dog-1 {
+  grid-area: dog1;
+}
+.dog-2 {
+  grid-area: dog2;
+}
+.dog-3 {
+  grid-area: dog3;
+}
+.dog-4 {
+  grid-area: dog4;
+}
+.dog-5 {
+  grid-area: dog5;
+}
+.dogs {
+  display: grid;
+  gap: 50px;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto auto auto;
+  grid-template-areas:
+    "dog1 dog2 dog3"
+    "dog4 dog4 dog3"
+    "dog4 dog4 dog3"
+    "dog5 dog5 dog5";
+}
+img {
+  transition: transform 0.5s linear;
+}
+img:hover {
+  transform: scale(1.05);
+}
